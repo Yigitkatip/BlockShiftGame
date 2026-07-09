@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 8558d3998a4b248ad99b210c679c076b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - gridRules: {instanceID: 0}
+  - block: {instanceID: 0}
+  - ui: {instanceID: 0}
+  - solidTilePrefab: {instanceID: 0}
+  - goalTilePrefab: {instanceID: 0}
+  - breakableTilePrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
